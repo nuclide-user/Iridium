@@ -4,7 +4,7 @@ resolver = "2"
 
 # Shared by both crates, so that they are always released together
 [workspace.package]
-version = "0.2.1"
+version = "0.4.0"
 edition = "2021"
 authors = ["J.A Sory jasory@rust-cas.org"]
 homepage = "https://rust-cas.org/physics/datasheets/nuclide.html"
@@ -14,4 +14,4 @@ categories = ["science"]
 
 [workspace.dependencies]
 # Keep the version equal to workspace.package.version
-Pion = { version = "0.2.1", path = "Pion" }
+Pion = { version = "0.4.0", path = "Pion" }
