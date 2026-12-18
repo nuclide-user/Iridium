@@ -1,0 +1,17 @@
+[workspace]
+members = ["Nuclide", "Pion"]
+resolver = "2"
+
+# Shared by both crates, so that they are always released together
+[workspace.package]
+version = "0.2.1"
+edition = "2021"
+authors = ["J.A Sory jasory@rust-cas.org"]
+homepage = "https://rust-cas.org/physics/datasheets/nuclide.html"
+repository = "https://github.com/JASory/Iridium"
+license = "MIT"
+categories = ["science"]
+
+[workspace.dependencies]
+# Keep the version equal to workspace.package.version
+Pion = { version = "0.2.1", path = "Pion" }

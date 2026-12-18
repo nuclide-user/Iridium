@@ -4,11 +4,11 @@ version = 4
 
 [[package]]
 name = "Nuclide"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "Pion",
 ]
 
 [[package]]
 name = "Pion"
-version = "0.0.3"
+version = "0.2.1"

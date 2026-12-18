@@ -1,16 +1,16 @@
 [package]
 name = "Nuclide"
-version = "0.2.0"
-edition = "2021"
-authors = ["J.A Sory jasory@rust-cas.org"]
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
 description = "Database and simple modeling of all known nuclides"
 keywords = ["atom","nuclide","isotope","elements","nuclear-physics"]
-homepage = "https://rust-cas.org/physics/datasheets/nuclide.html"
-repository = "https://github.com/JASory/Iridium"
-license = "MIT"
-categories = ["science"]
-readme = "README.md"
+homepage.workspace = true
+repository.workspace = true
+license.workspace = true
+categories.workspace = true
+readme = "../README.md"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-Pion = { version = "0.0.3", path = "../Pion" }
+Pion.workspace = true
