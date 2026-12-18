@@ -13,4 +13,4 @@ readme = "README.md"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-Pion = "0.0.2"
+Pion = { version = "0.0.3", path = "../Pion" }

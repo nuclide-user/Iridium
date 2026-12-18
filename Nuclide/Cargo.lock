@@ -11,6 +11,4 @@ dependencies = [
 
 [[package]]
 name = "Pion"
-version = "0.0.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7dd82c7dac7f08bdfee421f3a188b04d0f2654f83c513055be8a65492dd5a2dc"
+version = "0.0.3"

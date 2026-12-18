@@ -1,0 +1,17 @@
+[package]
+name = "Pion"
+version = "0.0.3"
+edition = "2021"
+authors = ["J.A Sory jasory@rust-cas.org"]
+description = "Simple particle physics library"
+keywords = ["nuclear-physics","anti-particle","nucleon","baryon","quark"]
+homepage = "https://rust-cas.org/physics/datasheets/nuclide.html"
+repository = "https://github.com/JASory/Iridium"
+license = "MIT"
+categories = ["science"]
+readme = "README.md"
+
+[lib]
+path = "lib.rs"
+
+[dependencies]
